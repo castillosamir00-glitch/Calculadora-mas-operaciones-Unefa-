@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tarea UNEFA - Calculadora</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <h1>Universidad Nacional Experimental Politécnica de la Fuerza Armada Nacional (UNEFA)</h1>
+
+    <form method="POST">
+        <table class="tabla-principal">
+            <tr>
+                <!-- Columna Izquierda: Logo de la UNEFA directo -->
+                <td style="width: 200px; text-align: center;">
+                    <img src="/static/logo_unefa.png" alt="Logo UNEFA" class="logo-unefa">
+                </td>
+                
+                <!-- Columna Derecha: Teclado de Calculadora -->
+                <td>
+                    <div class="caja-calculadora">
+                        <div style="font-size: 12px; margin-bottom: 3px; color: #002060; font-weight: bold;">Calculadora</div>
+                        
+                        <!-- Pantalla donde se acumula la operación -->
+                        <div class="pantalla">{{ expresion }}</div>
+                        <input type="hidden" name="expresion" value="{{ expresion }}">
+
+                        <!-- Botonera de la calculadora -->
+                        <div class="teclado">
+                            <button type="submit" name="accion" value="7">7</button>
+                            <button type="submit" name="accion" value="8">8</button>
+                            <button type="submit" name="accion" value="9">9</button>
+                            <button type="submit" name="accion" value="+">+</button>
+
+                            <button type="submit" name="accion" value="4">4</button>
+                            <button type="submit" name="accion" value="5">5</button>
+                            <button type="submit" name="accion" value="6">6</button>
+                            <button type="submit" name="accion" value="-">-</button>
+
+                            <button type="submit" name="accion" value="1">1</button>
+                            <button type="submit" name="accion" value="2">2</button>
+                            <button type="submit" name="accion" value="3">3</button>
+                            <button type="submit" name="accion" value="*">*</button>
+
+                            <button type="submit" name="accion" value="0">0</button>
+                            <button type="submit" name="accion" value="%">%</button>
+                            <button type="submit" name="accion" value="=">=</button>
+                            <button type="submit" name="accion" value="C">C</button>
+                        </div>
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <!-- Datos de los Integrantes abajo -->
+    <div class="seccion-integrantes">
+        <h3>Integrantes del Grupo:</h3>
+        <ul>
+            <li>Kevin Díaz - C.I: 29.989.838</li>
+            <li>Andrws Gudiño - C.I: 32.430.295</li>
+            <li>Beiker Villarroel - C.I: 31.637.293</li>
+            <li>Samir Castillo - C.I: 30.793.176</li>
+        </ul>
+    </div>
+
+</body>
+</html>
